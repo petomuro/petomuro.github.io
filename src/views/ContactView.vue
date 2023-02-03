@@ -117,7 +117,7 @@ const handleSubmit = (isFormValid: boolean) => {
     </p>
 
     <form class="p-fluid" @submit.prevent="handleSubmit(!v$.$invalid)">
-      <div class="p-float-label">
+      <div class="p-float-label mt-4">
         <TheInputText id="name" v-model="v$.name.$model" :class="{ 'p-invalid': v$.name.$invalid && submitted }"/>
         <label
             :class="{ 'p-error': v$.name.$invalid && submitted }"
