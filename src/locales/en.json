@@ -1,2 +1,59 @@
 {
+  "header": {
+    "home": "Home",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "home": {
+    "mainImage": "https://images.pexels.com/photos/2246476/pexels-photo-2246476.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "label": "Projects"
+  },
+  "projects": {},
+  "contact": {
+    "contactDialog": {
+      "success": {
+        "title": "#MESSAGE SENT SUCCESSFULLY",
+        "text": "Thank you for sending your message. I will answer you as soon as possible."
+      },
+      "fail": {
+        "title": "#MESSAGE FAILED TO SEND",
+        "text": "An error occurred while sending the message. Please try again later."
+      }
+    },
+    "title": "#GET IN TOUCH",
+    "text": "If you want to tell me something, fill out the contact form. I will look forward to it and reply as soon as possible!",
+    "form": {
+      "name": "Name",
+      "agreements": {
+        "firstPart": "I agree to the",
+        "secondPart": "terms and conditions"
+      },
+      "validations": {
+        "name": "name",
+        "requiredV": "The field {property} is required."
+      },
+      "sendMessage": "SEND MESSAGE"
+    }
+  },
+  "footer": {
+    "footerFirstSection": {
+      "title": "#MENU",
+      "labels": {
+        "home": "Home",
+        "projects": "Projects",
+        "contact": "Contact"
+      }
+    },
+    "footerSecondSection": {
+      "title": "Peter-Murin",
+      "text": "All rights reserved."
+    }
+  },
+  "agreements": {
+    "title": "#CONSENT TO THE PROCESSING OF PERSONAL DATA",
+    "text": "By filling in the personal data on this application, I, as the person concerned, give my consent to the processing of my personal data in accordance with the provisions of § 14 par. 1 of Act no. 18/2018 Coll.. I was informed that in accordance with the provisions of § 14 par. 3 of Act No. 18/2018 Coll. As a data subject, I can withdraw my consent to the processing of personal data concerning me at any time. Furthermore, I was informed that the withdrawal of consent does not affect the legality of the processing of personal data based on the consent before its withdrawal, that is, before the consent was given, and also that, as a data subject, I can withdraw the consent in the same way as it was granted."
+  },
+  "notFound": {
+    "title": "Page not found"
+  }
 }

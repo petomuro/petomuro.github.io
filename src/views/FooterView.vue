@@ -1,0 +1,49 @@
+<script lang="ts" setup>
+import router from "../router/index";
+import {useI18n} from "vue-i18n";
+
+const {t} = useI18n({useScope: "global"});
+</script>
+
+<template>
+  <div class="flex flex-column">
+    <div class="flex align-items-center p-4 lg:px-8">
+      <h4 class="mr-2 text-sm font-bold">
+        {{ t("footer.footerFirstSection.title") }}
+      </h4>
+
+      <RouterLink
+          v-for="(item, index) in router.options.routes" :key="item.name" :to="item.path"
+          class="mx-2 no-underline">
+      <span v-if="index < 3" class="text-sm text-dark-white-color underline">{{
+          t(`footer.footerFirstSection.labels.${item.name.toLowerCase()}`)
+        }}</span>
+      </RouterLink>
+    </div>
+
+    <div class="p-4 lg:px-8 border-top-1">
+      <div class="flex justify-content-between align-items-center">
+        <p class="mr-2 text-sm">
+          &copy; 2022 {{ t("footer.footerSecondSection.title") }}.
+          {{ t("footer.footerSecondSection.text") }}
+        </p>
+
+        <div class="flex">
+          <a class="mx-2 no-underline" href="https://github.com/petomuro">
+            <i class="pi pi-github text-2xl text-dark-white-color"></i>
+          </a>
+
+          <a
+              class="ml-2 no-underline"
+              href="https://sk.linkedin.com/in/peter-mur%C3%ADn-0091b1222?trk=public_profile_browsemap">
+            <i class="pi pi-linkedin text-2xl text-dark-white-color"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+
+</style>

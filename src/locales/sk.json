@@ -1,2 +1,59 @@
 {
+  "header": {
+    "home": "Domov",
+    "projects": "Projekty",
+    "contact": "Kontakt"
+  },
+  "home": {
+    "mainImage": "https://images.pexels.com/photos/2246476/pexels-photo-2246476.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "label": "Projekty"
+  },
+  "projects": {},
+  "contact": {
+    "contactDialog": {
+      "success": {
+        "title": "#SPRÁVA ÚSPEŠNE ODOSLANÁ",
+        "text": "Ďakujem za odoslanie Vašej správy. Odpoviem Vám hneď ako to bude možné."
+      },
+      "fail": {
+        "title": "#SPRÁVU SA NEPODARILO ODOSLAŤ",
+        "text": "Pri odosielaní správy nastala chyba. Skúste to znova neskôr."
+      }
+    },
+    "title": "#NAPÍŠTE MI",
+    "text": "Pokiaľ mi chcete niečo oznámiť, vyplňte kontaktný formulár. Budem sa tešiť a odpoviem čo možno najrýchlejšie!",
+    "form": {
+      "name": "Meno",
+      "agreements": {
+        "firstPart": "Súhlasím so",
+        "secondPart": "spracovaním osobných údajov"
+      },
+      "validations": {
+        "name": "meno",
+        "requiredV": "Pole {property} je povinné."
+      },
+      "sendMessage": "POSLAŤ SPRÁVU"
+    }
+  },
+  "footer": {
+    "footerFirstSection": {
+      "title": "#MENU",
+      "labels": {
+        "home": "Domov",
+        "projects": "Projekty",
+        "contact": "Kontakt"
+      }
+    },
+    "footerSecondSection": {
+      "title": "Peter-Murín",
+      "text": "Všetky práva vyhradené."
+    }
+  },
+  "agreements": {
+    "title": "#SÚHLAS SO SPRACOVANÍM OSOBNÝCH ÚDAJOV",
+    "text": "Vyplnením osobných údajov na tejto žiadosti udeľujem ako dotknutá osoba súhlas so spracovaním svojich osobných údajov v zmysle ustanovení § 14 ods. 1 zákona č. 18/2018 Z.z.. Bol/a/ som poučený/á/, že v zmysle ustanovení § 14 ods. 3 zákona č. 18/2018 Z.z. môžem ako dotknutá osoba kedykoľvek odvolať svoj súhlas na spracovanie osobných údajov, ktoré sa ma týkajú. Ďalej som bol/a/ informovaný/á/, že odvolanie súhlasu nemá vplyv na zákonnosť spracovania osobných údajov založeného na súhlase pred jeho odvolaním, to je pred poskytnutím súhlasu a tiež, že ako dotknutá osoba,  môžem súhlas odvolať rovnakým spôsobom, ako ho udelil/a/."
+  },
+  "notFound": {
+    "title": "Stránka nenájdená"
+  }
 }
