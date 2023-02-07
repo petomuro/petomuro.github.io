@@ -43,7 +43,7 @@ const sendMessage = async (): Promise<number> => {
   try {
     const response = await emailjs.send(import.meta.env.VITE_SERVICE_ID, import.meta.env.VITE_TEMPLATE_ID, {
       from_name: state.name,
-      to_name: "Test",
+      from_email: state.email,
       message: state.text
     }, import.meta.env.VITE_PUBLIC_KEY);
 
