@@ -17,13 +17,12 @@ import TheInputText from "primevue/inputtext";
 import TheMenubar from "primevue/menubar";
 import TheTextarea from "primevue/textarea";
 
-import "primevue/resources/themes/viva-dark/theme.css";
-import "primevue/resources/primevue.min.css";
-import "primeicons/primeicons.css";
-
-import "primeflex/primeflex.css";
-
 import "./assets/style.css";
+import "aos/dist/aos.css";
+import "primeflex/primeflex.css";
+import "primeicons/primeicons.css";
+import "primevue/resources/primevue.min.css";
+import "primevue/resources/themes/viva-dark/theme.css";
 
 const messages = {
     en: en,

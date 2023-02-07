@@ -30,7 +30,7 @@ const {t} = useI18n({useScope: "global"});
   <div class="flex flex-column">
     <TheImage :src="t('home.mainImage')" alt="Main image" image-class="w-full"/>
 
-    <div class="flex flex-column p-4 lg:p-8 background-dark-white-color text-dark-white-color">
+    <div class="flex flex-column p-4 lg:p-8 background-dark-white-color text-dark-white-color" data-aos="fade-right">
       <h2 class="text-xl sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold">
         {{ t(`home.firstSection.title`) }}
       </h2>
@@ -67,13 +67,13 @@ const {t} = useI18n({useScope: "global"});
     </div>
 
     <div class="flex flex-wrap lg:flex-nowrap p-4 lg:p-8 background-white-dark-color text-white-dark-color">
-      <div class="flex lg:flex-1 mb-2 lg:mb-0 mr-0 lg:mr-5 mt-0 lg:-mt-7">
+      <div class="flex lg:flex-1 mb-2 lg:mb-0 mr-0 lg:mr-5 mt-0 lg:-mt-7" data-aos="fade-right">
         <TheImage
             :src="t('home.secondSection.image')" alt="Second section image" class="mt-0 lg:-mt-7"
             image-class="second-section-image w-full"/>
       </div>
 
-      <div class="flex flex-column lg:flex-1 mt-2 lg:mt-0 ml-0 lg:ml-5">
+      <div class="flex flex-column lg:flex-1 mt-2 lg:mt-0 ml-0 lg:ml-5" data-aos="fade-left">
         <h2 class="text-xl sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold">
           {{ t('home.secondSection.title') }}
         </h2>
@@ -85,7 +85,7 @@ const {t} = useI18n({useScope: "global"});
     </div>
   </div>
 
-  <div class="flex p-4 lg:p-8 background-dark-white-color text-dark-white-color">
+  <div class="flex flex-column p-4 lg:p-8 background-dark-white-color text-dark-white-color" data-aos="fade-up">
     <TheCarousel
         :num-scroll="3" :num-visible="4" :responsive-options="carouselResponsiveOptions"
         :value="thirdSectionDataCount" circular>
@@ -100,7 +100,7 @@ const {t} = useI18n({useScope: "global"});
   </div>
 
   <div class="flex flex-column p-4 lg:p-8 background-white-dark-color text-white-dark-color">
-    <div class="flex flex-column mb-2">
+    <div class="flex flex-column mb-2" data-aos="fade-up">
       <h2 class="text-xl sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold">
         {{ t("home.fourthSection.title") }}
       </h2>
@@ -112,7 +112,7 @@ const {t} = useI18n({useScope: "global"});
       <!--eslint-enable-->
     </div>
 
-    <div class="flex justify-content-center my-2">
+    <div class="flex flex-column align-items-center my-2" data-aos="fade-up">
       <RouterLink :to="router.options.routes[1].path" class="no-underline">
             <span class="text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline">{{
                 t("home.fourthSection.label")
@@ -120,11 +120,10 @@ const {t} = useI18n({useScope: "global"});
       </RouterLink>
     </div>
 
-    <div class="flex flex-wrap lg:flex-nowrap justify-content-evenly align-items-center mt-2">
+    <div class="flex flex-wrap lg:flex-nowrap justify-content-evenly align-items-center mt-2" data-aos="fade-up">
       <div
           v-for="(item, index) in fourthSectionDataCount" :key="item"
-          :class="{ 'mr-2': index === 0, 'mx-2': index > 0 && index < fourthSectionDataCount - 1, 'ml-2': index === fourthSectionDataCount - 1 }"
-          class="flex flex-column align-items-center">
+          class="flex flex-column align-items-center m-2">
         <TheImage
             :src="t(`home.fourthSection.content[${index}].image`)"
             alt="Projects icon" image-class="border-circle h-5rem"/>
