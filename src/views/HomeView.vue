@@ -123,7 +123,8 @@ const {t} = useI18n({useScope: "global"});
     <div class="flex flex-wrap lg:flex-nowrap justify-content-evenly align-items-center mt-2" data-aos="fade-up">
       <div
           v-for="(item, index) in fourthSectionDataCount" :key="item"
-          class="flex flex-column align-items-center m-2">
+          :class="{ 'mr-2': index === 0, 'mx-2': index > 0 && index < fourthSectionDataCount - 1, 'ml-2': index === fourthSectionDataCount - 1 }"
+          class="flex flex-column align-items-center my-2">
         <TheImage
             :src="t(`home.fourthSection.content[${index}].image`)"
             alt="Projects icon" image-class="border-circle h-5rem"/>
