@@ -8,6 +8,7 @@ import {createI18n} from "vue-i18n";
 
 import ScrollTop from "primevue/scrolltop";
 import TheButton from "primevue/button";
+import TheCarousel from "primevue/carousel";
 import TheCheckbox from "primevue/checkbox";
 import TheDialog from "primevue/dialog";
 import TheDropdown from "primevue/dropdown";
@@ -43,6 +44,7 @@ app.use(PrimeVue);
 app.use(i18n);
 app.component("ScrollTop", ScrollTop);
 app.component("TheButton", TheButton);
+app.component("TheCarousel", TheCarousel);
 app.component("TheCheckbox", TheCheckbox);
 app.component("TheDialog", TheDialog);
 app.component("TheDropdown", TheDropdown);

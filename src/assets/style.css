@@ -77,6 +77,14 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+.background-white-dark-color {
+    background: var(--vt-c-white);
+}
+
+.background-dark-white-color {
+    background: var(--vt-c-black);
+}
+
 .text-white-dark-color {
     color: var(--vt-c-text-light-1)
 }

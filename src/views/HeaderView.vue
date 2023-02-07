@@ -30,15 +30,17 @@ loadLang();
 </script>
 
 <template>
-  <TheMenubar :model="items" class="flex px-4 lg:px-8">
-    <template #end>
-      <TheDropdown
-          v-model="locale"
-          :options="availableLocales"
-          @change="lang = locale"
-      />
-    </template>
-  </TheMenubar>
+  <div class="flex flex-column">
+    <TheMenubar :model="items" class="px-4 lg:px-8">
+      <template #end>
+        <TheDropdown
+            v-model="locale"
+            :options="availableLocales"
+            @change="lang = String(locale)"
+        />
+      </template>
+    </TheMenubar>
+  </div>
 </template>
 
 <style scoped>

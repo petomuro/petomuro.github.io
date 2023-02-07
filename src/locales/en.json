@@ -5,10 +5,160 @@
     "contact": "Contact"
   },
   "home": {
-    "mainImage": "https://images.pexels.com/photos/2246476/pexels-photo-2246476.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-    "label": "Projects"
+    "mainImage": "./src/assets/images/global/peterMurinEN.png",
+    "label": "Projects",
+    "firstSection": {
+      "title": "#I`M PROGRESSING",
+      "content": [
+        {
+          "firstPart": "In",
+          "secondPart": {
+            "0": "IT",
+            "1": " since 2018"
+          }
+        },
+        {
+          "firstPart": "As",
+          "secondPart": {
+            "0": "IT ADMINISTRATOR",
+            "1": " from 2019 to 2021"
+          }
+        },
+        {
+          "firstPart": "and now as",
+          "secondPart": {
+            "0": "SOFTWARE DEVELOPER",
+            "1": " - since 2021"
+          }
+        },
+        {
+          "firstPart": "I was awarded Bc. in",
+          "secondPart": {
+            "0": "APPLIED INFORMATICS FROM THE UNIVERSITY OF SS. CYRIL AND METHODIUS IN TRNAVA",
+            "1": ""
+          }
+        },
+        {
+          "firstPart": "had been",
+          "secondPart": {
+            "0": "CERTIFIED BY %cert-link-udacity%, %cert-link-vita%, %cert-link-net-acad%",
+            "1": ""
+          }
+        }
+      ]
+    },
+    "secondSection": {
+      "image": "./src/assets/images/home/strenghtsEN.gif",
+      "title": "#STRENGTHS AND INTERESTS",
+      "text": "One of my biggest drivers is my passion for solving problems through IT. I'm a team player, who never lets a teammate down. While working in IT, I have gained valuable insights into its practical application, and developed a deeper understanding of day-to-day operations across several different industries. Over the time, I worked on many projects with tight deadlines, which allowed me to develop excellent time management skills. Therefore, I always deliver projects on time, within specs. and above required standards. My main career goal is to continuously improve, acquire new knowledge and skills. I consider neural networks, deep learning, machine learning or artificial intelligence in general to be the most interesting topics in the IT industry and I see myself going in this direction.  I also enjoy developing native, web and hybrid applications."
+    },
+    "thirdSection": {
+      "content": [
+        {
+          "image": "./src/assets/images/home/awsMLFoundations.png"
+        },
+        {
+          "image": "./src/assets/images/home/postgreSQLIV.png"
+        },
+        {
+          "image": "./src/assets/images/home/postgreSQLI.png"
+        },
+        {
+          "image": "./src/assets/images/home/postgreSQLII.png"
+        },
+        {
+          "image": "./src/assets/images/home/postgreSQLIII.png"
+        },
+        {
+          "image": "./src/assets/images/home/javascriptIVEN.png"
+        },
+        {
+          "image": "./src/assets/images/home/ccnaRoutingAndSwitching.png"
+        },
+        {
+          "image": "./src/assets/images/home/swiftIEN.png"
+        },
+        {
+          "image": "./src/assets/images/home/androidIIEN.png"
+        },
+        {
+          "image": "./src/assets/images/home/androidIEN.png"
+        }
+      ]
+    },
+    "fourthSection": {
+      "title": "#MY BIGGEST MILESTONES",
+      "text": "During my career I collaborated on many projects, taking my knowledge and practice to the next higher level. So far, among my biggest achievements, I consider the upgrade of the bank's internal system, and the %app-store-link%, which I was responsible for. Currently, in my free time, I am working on my own project - a multi-platform application for Android and iOS devices - created in Flutter. You can find all other details about my work in the Projects section.",
+      "label": "Projects",
+      "content": [
+        {
+          "image": "./src/assets/images/home/365bank.png",
+          "text": "#365 BANK"
+        },
+        {
+          "image": "./src/assets/images/home/scorable.png",
+          "text": "#SCORABLE"
+        },
+        {
+          "image": "./src/assets/images/home/peterMurinEN.png",
+          "text": "#PETER MURIN"
+        },
+        {
+          "image": "./src/assets/images/home/virtualKiosk-ekolok.png",
+          "text": "#VIRTUAL KIOSK - EKOLOK"
+        },
+        {
+          "image": "./src/assets/images/home/snakeGame.png",
+          "text": "#SNAKE GAME"
+        },
+        {
+          "image": "./src/assets/images/home/tinySorter.png",
+          "text": "#TINY SORTER"
+        },
+        {
+          "image": "./src/assets/images/home/facultyWebsite.png",
+          "text": "#FACULTY WEBSITE"
+        }
+      ]
+    }
   },
-  "projects": {},
+  "projects": [
+    {
+      "image": "./src/assets/images/projects/365bank.png",
+      "title": "#365 BANK",
+      "text": "Upgrade of the internal system for 365 bank, where my task was development, implementation and testing of various functionalities based on the client`s requirements in the front-end part of the project. During the development, I worked with Javascript/Typescript languages, Vue framework, HTML, CSS, SCSS and MS SQL."
+    },
+    {
+      "image": "./src/assets/images/projects/scorableEN.jpg",
+      "title": "#SCORABLE",
+      "text": "This application was created in Objective-C + UIKit, and my task was to complete an analysis and comparison of new alternative technology, then replacing the old technology with new ones and comparing the functionalities with the Android version. Currently, the application uses the programming language Swift + SwiftUI framework. The application can be downloaded and tested %app-store-link%."
+    },
+    {
+      "image": "./src/assets/images/global/peterMurinEN.png",
+      "title": "#PETER MURIN",
+      "text": "A personal website that I decided to create as an alternative to a CV. This website contains my work experience, my strengths or interests and the biggest milestones (or projects) that I have worked on during my career. The website consists of three parts: front-end (Vue), back-end (Express) and database (PostgreSQL)."
+    },
+    {
+      "image": "./src/assets/images/projects/virtualKiosk-ekolok.png",
+      "title": "#VIRTUAL KIOSK - EKOLOK",
+      "text": "My task was to create, implement and test various functionalities based on the client`s needs and requirements. While working on this project, I utilised ASP.NET, C# and MS SQL. Since this project is actually a hybrid application, it was also necessary to update and test newly implemented functionalities on iOS or Android devices, and correct unwanted errors. Virtual kiosk - eKolok is possible to view %app-link%. "
+    },
+    {
+      "image": "./src/assets/images/projects/snakeGame.gif",
+      "title": "#SNAKE GAME",
+      "text": "My Bachelor`s thesis focused on neural networks, where my task was to teach a neural network to play the snake game. I created three solutions to the given problem, namely %ga%, %rl% and %sl%. I programmed all three solutions in Python and for deep learning of neural networks I used one of the most famous frameworks: Keras."
+    },
+    {
+      "image": "./src/assets/images/projects/tinySorter.gif",
+      "title": "#TINY SORTER",
+      "text": "The aim of this project was to create 3D game for children to raise their environmental awareness. My classmate and I used the Unity game engine to develop Tiny Sorter. We used Slack for communication, Trello for creating and managing tasks, and git for managing directories. We also used agile methodology during the development. The game can be downloaded and tested %game-link% or you can watch a small video tutorial for it %video-link%."
+    },
+    {
+      "image": "./src/assets/images/projects/facultyWebsite.png",
+      "title": "#FACULTY WEBSITE",
+      "text": "The project was aimed at designing and developing a website for the new faculty Institute of Management at the University of Ss. Cyril and Methodius in Trnava, where I studied at the time. I used the Joomla editorial system to create the website. While creating the website, I gained knowledge and skills mainly in PHP, CSS, MySQL, content management systems (CMS), and project management."
+    }
+  ],
   "contact": {
     "contactDialog": {
       "success": {

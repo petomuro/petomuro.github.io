@@ -7,34 +7,43 @@ const {t} = useI18n({useScope: "global"});
 
 <template>
   <div class="flex flex-column">
-    <div class="flex align-items-center p-4 lg:px-8">
-      <h4 class="mr-2 text-sm font-bold">
-        {{ t("footer.footerFirstSection.title") }}
-      </h4>
+    <div class="flex align-items-center p-4 lg:px-8 background-dark-white-color text-dark-white-color">
+      <div class="mr-2">
+        <h4 class="text-sm font-bold">
+          {{ t("footer.footerFirstSection.title") }}
+        </h4>
+      </div>
 
       <RouterLink
-          v-for="(item, index) in router.options.routes" :key="item.name" :to="item.path"
-          class="mx-2 no-underline">
+          v-for="(item, index) in router.options.routes" :key="item.name"
+          :class="{ 'mx-2': index >= 0 && index < router.options.routes.length - 1, 'ml-2': index === router.options.routes.length - 1 }"
+          :to="item.path"
+          class="no-underline">
       <span v-if="index < 3" class="text-sm text-dark-white-color underline">{{
-          t(`footer.footerFirstSection.labels.${item.name.toLowerCase()}`)
+          t(`footer.footerFirstSection.labels.${String(item.name).toLowerCase()}`)
         }}</span>
       </RouterLink>
     </div>
 
-    <div class="p-4 lg:px-8 border-top-1">
-      <div class="flex justify-content-between align-items-center">
-        <p class="mr-2 text-sm">
+    <div
+        class="flex justify-content-between align-items-center p-4 lg:px-8 background-dark-white-color text-dark-white-color border-top-1">
+      <div class="mr-2">
+        <p class="text-sm">
           &copy; 2022 {{ t("footer.footerSecondSection.title") }}.
           {{ t("footer.footerSecondSection.text") }}
         </p>
+      </div>
 
-        <div class="flex">
-          <a class="mx-2 no-underline" href="https://github.com/petomuro">
+      <div class="flex">
+        <div class="mr-2">
+          <a class="no-underline" href="https://github.com/petomuro">
             <i class="pi pi-github text-2xl text-dark-white-color"></i>
           </a>
+        </div>
 
+        <div class="ml-2">
           <a
-              class="ml-2 no-underline"
+              class="no-underline"
               href="https://sk.linkedin.com/in/peter-mur%C3%ADn-0091b1222?trk=public_profile_browsemap">
             <i class="pi pi-linkedin text-2xl text-dark-white-color"></i>
           </a>
