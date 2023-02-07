@@ -5,7 +5,7 @@
     "contact": "Kontakt"
   },
   "home": {
-    "mainImage": "./src/assets/images/global/peterMurinSK.png",
+    "mainImage": "/images/global/peterMurinSK.png",
     "label": "Projekty",
     "firstSection": {
       "title": "#NAPREDUJEM",
@@ -48,41 +48,41 @@
       ]
     },
     "secondSection": {
-      "image": "./src/assets/images/home/strenghtsSK.gif",
+      "image": "/images/home/strenghtsSK.gif",
       "title": "#OSOBNOSTNÉ PREDPOKLADY A ZÁUJMY",
       "text": "Medzi moju najsilnejšiu stránku patrí zapálenie k tomu čo aktuálne robím. Som tímový hráč, ktorý nenechá spoluhráča v štychu. Moje predchádzajúce skúsenosti mi poskytujú prax z viacerých odvetví vďaka nim som flexibilný. Mám skvelý time management, preto mi nerobí problém práca pod tlakom. Mojím cieľom je napredovať, neustále sa zlepšovať, naberať nové vedomosti a zručnosti. Za najzaujímavejšiu tématiku z odvetvia IT považujem neurónové siete, hlboké učenie, strojové učenie alebo vo všeobecnosti umelú inteligenciu. Taktiež som sa našiel aj v natívnych, webových a hybridných aplikáciách."
     },
     "thirdSection": {
       "content": [
         {
-          "image": "./src/assets/images/home/awsMLFoundations.png"
+          "image": "/images/home/awsMLFoundations.png"
         },
         {
-          "image": "./src/assets/images/home/postgreSQLIV.png"
+          "image": "/images/home/postgreSQLIV.png"
         },
         {
-          "image": "./src/assets/images/home/postgreSQLI.png"
+          "image": "/images/home/postgreSQLI.png"
         },
         {
-          "image": "./src/assets/images/home/postgreSQLII.png"
+          "image": "/images/home/postgreSQLII.png"
         },
         {
-          "image": "./src/assets/images/home/postgreSQLIII.png"
+          "image": "/images/home/postgreSQLIII.png"
         },
         {
-          "image": "./src/assets/images/home/javascriptIVSK.png"
+          "image": "/images/home/javascriptIVSK.png"
         },
         {
-          "image": "./src/assets/images/home/ccnaRoutingAndSwitching.png"
+          "image": "/images/home/ccnaRoutingAndSwitching.png"
         },
         {
-          "image": "./src/assets/images/home/swiftISK.png"
+          "image": "/images/home/swiftISK.png"
         },
         {
-          "image": "./src/assets/images/home/androidIISK.png"
+          "image": "/images/home/androidIISK.png"
         },
         {
-          "image": "./src/assets/images/home/androidISK.png"
+          "image": "/images/home/androidISK.png"
         }
       ]
     },
@@ -92,31 +92,31 @@
       "label": "Projekty",
       "content": [
         {
-          "image": "./src/assets/images/home/365bank.png",
+          "image": "/images/home/365bank.png",
           "text": "#365 BANKA"
         },
         {
-          "image": "./src/assets/images/home/scorable.png",
+          "image": "/images/home/scorable.png",
           "text": "#SCORABLE"
         },
         {
-          "image": "./src/assets/images/home/peterMurinSK.png",
+          "image": "/images/home/peterMurinSK.png",
           "text": "#PETER MURÍN"
         },
         {
-          "image": "./src/assets/images/home/virtualKiosk-ekolok.png",
+          "image": "/images/home/virtualKiosk-ekolok.png",
           "text": "#VIRTUÁLNY KIOSK - EKOLOK"
         },
         {
-          "image": "./src/assets/images/home/snakeGame.png",
+          "image": "/images/home/snakeGame.png",
           "text": "#HRA HAD"
         },
         {
-          "image": "./src/assets/images/home/tinySorter.png",
+          "image": "/images/home/tinySorter.png",
           "text": "#TINY SORTER"
         },
         {
-          "image": "./src/assets/images/home/facultyWebsite.png",
+          "image": "/images/home/facultyWebsite.png",
           "text": "#WEBSTRÁNKA FAKULTY"
         }
       ]
@@ -124,37 +124,37 @@
   },
   "projects": [
     {
-      "image": "./src/assets/images/projects/365bank.png",
+      "image": "/images/projects/365bank.png",
       "title": "#365 BANKA",
       "text": "Upgrade interného systému pre 365 banku, kde mojou úlohou bol vývoj, implementácia a testovanie rôznych funkcionalít na základe požiadaviek klienta vo frontendovej časti projektu. Pri vývoji som pracoval s jazykmi Javascript/Typescript, Vue frameworkom, HTML, CSS, SCSS a MS SQL."
     },
     {
-      "image": "./src/assets/images/projects/scorableSK.jpg",
+      "image": "/images/projects/scorableSK.jpg",
       "title": "#SCORABLE",
       "text": "Aplikácia bola vytvorená v Objective-C + UIKit a mojou úlohou pri práci na tomto projekte bola kompletná analýza a porovnanie nových technológií, následne nahradenie starej technológie novou a dorovnanie funkcionalít s Android verziou. Aktuálne sa v aplikácii používa programovací jazyk Swift + SwiftUI framework. Aplikáciu je možné si stiahnuť a otestovať %app-store-link%."
     },
     {
-      "image": "./src/assets/images/global/peterMurinSK.png",
+      "image": "/images/global/peterMurinSK.png",
       "title": "#PETER MURÍN",
       "text": "Osobná webstránka, ktorú som sa rozhodol vytvoriť ako alternatívu k životopisu. Táto webstránka obsahuje moje pracovné skúsenosti, silné stránky či záujmy a najväčšie milníky (respektíve projekty), na ktorých som počas svojej kariéry pracoval. Webstránku tvoria tri časti a to front-end (Vue), back-end (Express) a databáza (PostgreSQL)."
     },
     {
-      "image": "./src/assets/images/projects/virtualKiosk-ekolok.png",
+      "image": "/images/projects/virtualKiosk-ekolok.png",
       "title": "#VIRTUÁLNY KIOSK - EKOLOK",
       "text": "Mojou úlohou bolo vytvoriť, implementovať a otestovať rôzne funkcionality na základe potrieb a žiadostí klienta. Pri práci na tomto projekte som pracoval s jazykmi ASP.NET, C# a MS SQL. Keďže tento projekt je vlastne hybridná aplikácia, taktiež bolo nutné aktualizovať a otestovať novo implementované funkcionality aj na iOS či Android zariadeniach, prípadne opraviť nežiadúce chyby. Virtuálny kiosk - eKolok je možné si pozrieť %app-link%."
     },
     {
-      "image": "./src/assets/images/projects/snakeGame.gif",
+      "image": "/images/projects/snakeGame.gif",
       "title": "#HRA HAD",
       "text": "Bakalárska práca zameraná na neurónové siete, kde mojou úlohou bolo naučiť neurónovú sieť hrať hru had. Vytvoril som tri riešenia danej problematiky a to %ga%, %rl% a %sl%. Všetky tri riešenia som naprogramoval v jazyku Python a pre hlboké učenie neurónových sietí som použil jednu z najznámejších frameworkov, Keras."
     },
     {
-      "image": "./src/assets/images/projects/tinySorter.gif",
+      "image": "/images/projects/tinySorter.gif",
       "title": "#TINY SORTER",
       "text": "Projekt bol zameraný na vytvorenie serióznej 3D hry na tému životné prostredie. Pri vývoji hry Tiny Sorter sme s mojím spolužiakom použili herný engine Unity. Na komunikáciu sme využívali aplikáciu Slack, na vytváranie a manažovanie úloh Trello a na manažovanie adresárov git. Pri vývoji sme taktiež používali agilnú metodiku. Hru je možné si stiahnuť a otestovať %game-link% alebo pozrieť k nej menší video návod %video-link%."
     },
     {
-      "image": "./src/assets/images/projects/facultyWebsite.png",
+      "image": "/images/projects/facultyWebsite.png",
       "title": "#WEBSTRÁNKA FAKULTY",
       "text": "Projekt bol zameraný na vytvorenie a nadizajnovanie webstránky pre novú fakultu univerzity, na ktorej som študoval. Na vytvorenie webstránky som použil redakčný systém Joomla. Pri tvorení webstránky som získal vedomosti a zručnosti hlavne z PHP, CSS, MySQL, redakčných systémov (CMS), nasadzovania projektu do produkcie a podobne. V súčasnosti, už tento projekt nie je aktuálny."
     }
