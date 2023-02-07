@@ -2,6 +2,7 @@
 import {innerHtml} from "../mixins/utils";
 import router from "../router";
 import {useI18n} from "vue-i18n";
+import {Ref, ref, watch} from "vue";
 
 const firstSectionDataCount = 5;
 const carouselResponsiveOptions = [
@@ -22,8 +23,24 @@ const carouselResponsiveOptions = [
   },
 ];
 const thirdSectionDataCount = 10;
+const thirdSectionData: Ref<string[]> = ref([]);
 const fourthSectionDataCount = 7;
-const {t} = useI18n({useScope: "global"});
+const {t, locale} = useI18n({useScope: "global"});
+
+const prepareThirdSectionData = () => {
+  thirdSectionData.value = [];
+
+  for (let i = 0; i < thirdSectionDataCount; i++) {
+    thirdSectionData.value.push(t(`home.thirdSection.content[${i}].image`));
+  }
+};
+
+prepareThirdSectionData();
+
+watch(() => locale.value, () => {
+      prepareThirdSectionData();
+    }
+);
 </script>
 
 <template>
@@ -88,11 +105,11 @@ const {t} = useI18n({useScope: "global"});
   <div class="flex flex-column p-4 lg:p-8 background-dark-white-color text-dark-white-color" data-aos="fade-up">
     <TheCarousel
         :num-scroll="3" :num-visible="4" :responsive-options="carouselResponsiveOptions"
-        :value="thirdSectionDataCount" circular>
+        :value="thirdSectionData" circular>
       <template #item="slotProps">
         <div class="m-2">
           <TheImage
-              :src="t(`home.thirdSection.content[${slotProps.index}].image`)"
+              :src="slotProps.data"
               image-class="w-full" preview/>
         </div>
       </template>
