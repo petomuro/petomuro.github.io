@@ -26,8 +26,8 @@ const {t} = useI18n({useScope: "global"});
     </div>
 
     <div
-        class="flex justify-content-between align-items-center p-4 lg:px-8 background-dark-white-color text-dark-white-color border-top-1">
-      <div class="mr-2">
+        class="flex flex-column sm:flex-row justify-content-start lg:justify-content-between p-4 lg:px-8 background-dark-white-color text-dark-white-color border-top-1">
+      <div class="mr-0 sm:mr-2">
         <p class="text-sm">
           &copy; 2022 {{ t("footer.footerSecondSection.title") }}.
           {{ t("footer.footerSecondSection.text") }}
@@ -35,13 +35,13 @@ const {t} = useI18n({useScope: "global"});
       </div>
 
       <div class="flex">
-        <div class="mr-2">
+        <div class="ml-0 sm:ml-2 mr-2 mt-2 sm:mt-0">
           <a class="no-underline" href="https://github.com/petomuro">
             <i class="pi pi-github text-2xl text-dark-white-color"></i>
           </a>
         </div>
 
-        <div class="ml-2">
+        <div class="ml-2 mt-2 sm:mt-0">
           <a
               class="no-underline"
               href="https://sk.linkedin.com/in/peter-mur%C3%ADn-0091b1222?trk=public_profile_browsemap">
