@@ -4,7 +4,7 @@ import router from "../router";
 import {useI18n} from "vue-i18n";
 import {Ref, ref, watch} from "vue";
 
-const firstSectionDataCount = 5;
+const firstSectionDataCount = 6;
 const carouselResponsiveOptions = [
   {
     breakpoint: "1399px",
@@ -24,7 +24,7 @@ const carouselResponsiveOptions = [
 ];
 const thirdSectionDataCount = 10;
 const thirdSectionData: Ref<string[]> = ref([]);
-const fourthSectionDataCount = 7;
+const fourthSectionDataCount = 8;
 const {t, locale} = useI18n({useScope: "global"});
 
 const prepareThirdSectionData = () => {

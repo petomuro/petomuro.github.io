@@ -18,17 +18,24 @@
           }
         },
         {
-          "firstPart": "As",
+          "firstPart": "Part-time job as",
           "secondPart": {
             "0": "IT ADMINISTRATOR",
             "1": " from 2019 to 2021"
           }
         },
         {
-          "firstPart": "and now as",
+          "firstPart": "Full-time job as",
           "secondPart": {
             "0": "SOFTWARE DEVELOPER",
-            "1": " - since 2021"
+            "1": "from 2021 - 2023"
+          }
+        },
+        {
+          "firstPart": "And now as",
+          "secondPart": {
+            "0": "iOS DEVELOPER",
+            "1": " - since 2023"
           }
         },
         {
@@ -39,7 +46,7 @@
           }
         },
         {
-          "firstPart": "had been",
+          "firstPart": "Had been",
           "secondPart": {
             "0": "CERTIFIED BY %cert-link-udacity%, %cert-link-vita%, %cert-link-net-acad%",
             "1": ""
@@ -50,7 +57,7 @@
     "secondSection": {
       "image": "/images/home/strenghtsEN.gif",
       "title": "#STRENGTHS AND INTERESTS",
-      "text": "One of my biggest drivers is my passion for solving problems through IT. I'm a team player, who never lets a teammate down. While working in IT, I have gained valuable insights into its practical application, and developed a deeper understanding of day-to-day operations across several different industries. Over the time, I worked on many projects with tight deadlines, which allowed me to develop excellent time management skills. Therefore, I always deliver projects on time, within specs. and above required standards. My main career goal is to continuously improve, acquire new knowledge and skills. I consider neural networks, deep learning, machine learning or artificial intelligence in general to be the most interesting topics in the IT industry and I see myself going in this direction.  I also enjoy developing native, web and hybrid applications."
+      "text": "One of my biggest drivers is my passion for solving problems through IT. I'm a team player, who never lets a teammate down. While working in IT, I have gained valuable insights into its practical application, and developed a deeper understanding of day-to-day operations across several different industries. Over the time, I worked on many projects with tight deadlines, which allowed me to develop excellent time management skills. Therefore, I always deliver projects on time, within specs. and above required standards. My main career goal is to continuously improve, acquire new knowledge and skills. I consider neural networks, deep learning, machine learning or artificial intelligence in general to be the most interesting topics in the IT industry. I also enjoy developing native, web and hybrid applications."
     },
     "thirdSection": {
       "content": [
@@ -88,9 +95,13 @@
     },
     "fourthSection": {
       "title": "#MY BIGGEST MILESTONES",
-      "text": "During my career I collaborated on many projects, taking my knowledge and practice to the next higher level. So far, among my biggest achievements, I consider the upgrade of the bank's internal system, and the %app-store-link%, which I was responsible for. Currently, in my free time, I am working on my own project - a multi-platform application for Android and iOS devices - created in Flutter. You can find all other details about my work in the Projects section.",
+      "text": "During my career I collaborated on many projects, taking my knowledge and practice to the next higher level. So far, among my biggest achievements, I consider DOXXbet application, the upgrade of the bank's internal system, and the %app-store-link%, which I was responsible for. Currently, in my free time, I am working on my own project - a multi-platform application for Android and iOS devices - created in Flutter. You can find all other details about my work in the Projects section.",
       "label": "Projects",
       "content": [
+        {
+          "image": "/images/home/doxxbet.png",
+          "text": "#DOXXbet"
+        },
         {
           "image": "/images/home/365bank.png",
           "text": "#365 BANK"

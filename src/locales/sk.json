@@ -18,13 +18,6 @@
           }
         },
         {
-          "firstPart": "",
-          "secondPart": {
-            "0": "SOFTVÉROVÝ VÝVOJÁR",
-            "1": " - od roku 2021"
-          }
-        },
-        {
           "firstPart": "Part-time job ako",
           "secondPart": {
             "0": "IT ADMINISTRÁTOR",
@@ -32,17 +25,31 @@
           }
         },
         {
-          "firstPart": "Bc. na",
+          "firstPart": "Full-time job ako",
           "secondPart": {
-            "0": "KATEDRE APLIKOVANEJ INFORMATIKY",
+            "0": "SOFTVÉROVÝ VÝVOJÁR",
+            "1": " - v rokoch 2021 až 2023"
+          }
+        },
+        {
+          "firstPart": "A teraz ako",
+          "secondPart": {
+            "0": "iOS VÝVOJÁR",
+            "1": " - od roku 2023"
+          }
+        },
+        {
+          "firstPart": "Bol mi udelený titul Bc. z",
+          "secondPart": {
+            "0": "ODBORU APLIKOVANEJ INFORMATIKY NA UNIVERZITE SV. CYRILA A METODA V TRNAVE",
             "1": ""
           }
         },
         {
-          "firstPart": "",
+          "firstPart": "Bol som",
           "secondPart": {
-            "0": "CERTIFIKÁCIE",
-            "1": " a certifikáty"
+            "0": "CERTIFIKOVANÝ %cert-link-udacity%, %cert-link-vita%, %cert-link-net-acad%",
+            "1": ""
           }
         }
       ]
@@ -88,9 +95,13 @@
     },
     "fourthSection": {
       "title": "#MOJE NAJVÄČŠIE MILNÍKY",
-      "text": "Počas mojej kariéry som sa stretol z mnohými projektami, ktoré posunuli moje vedomosti a prax na vyššiu úroveň. Medzi moje najväčšie milníky radím upgrade interného systému banky, či aplikáciu vytvorenú na počítanie skóre svetoznámej hry, ktorú som dostal na zodpovednosť. Aktuálne vo voľnom čase pracujem na vlastnom projekte, ktorý bude multiplatformová aplikácia pre Android a iOS zariadenia, vytvorená vo Flutteri. Všetky ďalšie podrobnosti o mojej tvorbe nájdete v sekcii Projekty.",
+      "text": "Počas mojej kariéry som sa stretol z mnohými projektami, ktoré posunuli moje vedomosti a prax na vyššiu úroveň. Medzi moje najväčšie milníky radím DOXXbet aplikcáciu, upgrade interného systému banky, či aplikáciu vytvorenú na počítanie skóre svetoznámej hry, ktorú som dostal na zodpovednosť. Aktuálne vo voľnom čase pracujem na vlastnom projekte, ktorý bude multiplatformová aplikácia pre Android a iOS zariadenia, vytvorená vo Flutteri. Všetky ďalšie podrobnosti o mojej tvorbe nájdete v sekcii Projekty.",
       "label": "Projekty",
       "content": [
+        {
+          "image": "/images/home/doxxbet.png",
+          "text": "#DOXXbet"
+        },
         {
           "image": "/images/home/365bank.png",
           "text": "#365 BANKA"
