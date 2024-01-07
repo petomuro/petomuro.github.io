@@ -2,7 +2,7 @@
 import {innerHtml} from "../mixins/utils";
 import {useI18n} from "vue-i18n";
 
-const projectsCount = 7;
+const projectsCount = 9;
 const {t} = useI18n({useScope: "global"});
 </script>
 

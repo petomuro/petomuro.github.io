@@ -95,12 +95,16 @@
     },
     "fourthSection": {
       "title": "#MY BIGGEST MILESTONES",
-      "text": "During my career I collaborated on many projects, taking my knowledge and practice to the next higher level. So far, among my biggest achievements, I consider DOXXbet application, the upgrade of the bank's internal system, and the %app-store-link%, which I was responsible for. Currently, in my free time, I am working on my own project - a multi-platform application for Android and iOS devices - created in Flutter. You can find all other details about my work in the Projects section.",
+      "text": "During my career I collaborated on many projects, taking my knowledge and practice to the next higher level. So far, among my biggest achievements, I consider DOXXbet betting, DOXXbet casino, the upgrade of the bank's internal system, and the %scorabble%, which I was responsible for. Currently, in my free time, I am working on my own project - a multi-platform application for Android and iOS devices - created in Flutter. You can find all other details about my work in the Projects section.",
       "label": "Projects",
       "content": [
         {
-          "image": "/images/home/doxxbet.png",
-          "text": "#DOXXbet"
+          "image": "/images/home/doxxbetBetting.png",
+          "text": "#DOXXbet betting"
+        },
+        {
+          "image": "/images/home/doxxbetCasino.png",
+          "text": "#DOXXbet casino"
         },
         {
           "image": "/images/home/365bank.png",
@@ -135,6 +139,16 @@
   },
   "projects": [
     {
+      "image": "/images/projects/doxxbetBetting.png",
+      "title": "#DOXXBET BETTING",
+      "text": "My role in this project involves the development, implementation, and testing of new features, fixing undesired errors, and creating new components in accordance with the user interface design for the mobile application DOXXbet betting. This application was developed in Swift and utilizes the SwiftUI framework. The development process takes place within a 4-member team. For code management and team coordination, we use tools like Git for version control and GitLab for hosting repositories. Jira serves as a tool for tracking tasks and assigning them to individual team members. In addition, we integrate various external libraries to ensure the reliability and efficiency of our development such as SignalR, Alamofire, Firebase, SwiftLint, and others. In this way, we strive to achieve high quality and functionality in the resulting DOXXbet betting mobile application. Data in the application is obtained from our own backend, managed by another team. The application's structure consists of three libraries. The first is dedicated to the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and similar functionalities. An important aspect of our development is the component-based approach, ensuring that individual parts of the application are separated and reusable. This creates an efficient and sustainable development process."
+    },
+    {
+      "image": "/images/projects/doxxbetCasino.png",
+      "title": "#DOXXBET CASINO",
+      "text": "Within the DOXXbet casino project, my role involves the development, implementation, and testing of new features for the mobile application. Similar to the DOXXbet betting application, we work with Swift and utilize the SwiftUI framework. Our 4-member team manages version control using Git and GitLab, tracks tasks through Jira, and incorporates various libraries such as SignalR, Alamofire, Firebase, SwiftLint, and others. Similar to DOXXbet betting, data in the application is managed by our own backend, overseen by another team. The three main libraries encompassed in the application structure are shared between both projects - DOXXbet betting and DOXXbet casino. The first library focuses on the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and more. As in the case of DOXXbet betting, we prioritize a component-based approach to achieve modularity and reusability of application parts."
+    },
+    {
       "image": "/images/projects/365bank.png",
       "title": "#365 BANK",
       "text": "Upgrade of the internal system for 365 bank, where my task was development, implementation and testing of various functionalities based on the client`s requirements in the front-end part of the project. During the development, I worked with Javascript/Typescript languages, Vue framework, HTML, CSS, SCSS and MS SQL."
@@ -142,7 +156,7 @@
     {
       "image": "/images/projects/scorableEN.jpg",
       "title": "#SCORABLE",
-      "text": "This application was created in Objective-C + UIKit, and my task was to complete an analysis and comparison of new alternative technology, then replacing the old technology with new ones and comparing the functionalities with the Android version. Currently, the application uses the programming language Swift + SwiftUI framework. The application can be downloaded and tested %app-store-link%."
+      "text": "This application was created in Objective-C + UIKit, and my task was to complete an analysis and comparison of new alternative technology, then replacing the old technology with new ones and comparing the functionalities with the Android version. Currently, the application uses the programming language Swift + SwiftUI framework. The application can be downloaded and tested %scorabble%."
     },
     {
       "image": "/images/global/peterMurinEN.png",

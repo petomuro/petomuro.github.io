@@ -24,7 +24,7 @@ const carouselResponsiveOptions = [
 ];
 const thirdSectionDataCount = 10;
 const thirdSectionData: Ref<string[]> = ref([]);
-const fourthSectionDataCount = 8;
+const fourthSectionDataCount = 9;
 const {t, locale} = useI18n({useScope: "global"});
 
 const prepareThirdSectionData = () => {

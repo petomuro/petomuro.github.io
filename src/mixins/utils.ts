@@ -36,7 +36,7 @@ export const innerHtml = (text: string): string => {
             "<a class='no-underline' target='_blank' href='https://www.netacad.com/'><span class='font-bold text-dark-white-color underline'>NETWORKING ACADEMY</span></a>"
         )
         .replace(
-            "%app-store-link%",
+            "%scorabble%",
             "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>application created to count the scores of the world-famous game</span></a>"
         )
         .replace(
@@ -64,8 +64,12 @@ export const innerHtml = (text: string): string => {
             "<a class='no-underline' target='_blank' href='https://github.com/petomuro/Snake-SL'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-dark-white-color underline'>Supervised learning (SL)</span></a>"
         )
         .replace(
-            "%app-store-link%",
-            "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>here</span></a>"
+            "%doxxbet-casino%",
+            "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>DOXXbet casino</span></a>"
+        )
+        .replace(
+            "%doxxbet-betting%",
+            "<a class='no-underline' target='_blank' href='https://apps.apple.com/sk/app/doxxbet/id1230126129'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-dark-white-color underline'>DOXXbet betting</span></a>"
         );
     const slovakText = text
         .replace(
@@ -81,7 +85,7 @@ export const innerHtml = (text: string): string => {
             "<a class='no-underline' target='_blank' href='https://www.netacad.com/'><span class='font-bold text-dark-white-color underline'>NETWORKING ACADEMY</span></a>"
         )
         .replace(
-            "%app-store-link%",
+            "%scorabble%",
             "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>aplikácia vytvorená na počítanie skóre svetoznámej hry</span></a>"
         )
         .replace(
@@ -109,9 +113,17 @@ export const innerHtml = (text: string): string => {
             "<a class='no-underline' target='_blank' href='https://github.com/petomuro/Snake-SL'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-dark-white-color underline'>Učenie s učiteľom (SL)</span></a>"
         )
         .replace(
-            "%app-store-link%",
-            "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>tu</span></a>"
+            "%doxxbet-casino%",
+            "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>DOXXbet kasíno</span></a>"
+        )
+        .replace(
+            "%doxxbet-betting%",
+            "<a class='no-underline' target='_blank' href='https://apps.apple.com/sk/app/doxxbet/id1230126129'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-dark-white-color underline'>DOXXbet tipovanie</span></a>"
         );
 
     return locale.value === "en" ? englishText : slovakText;
+};
+
+export const scrollTop = (): void => {
+    window.scrollTo(0,0);
 };
