@@ -100,11 +100,11 @@
       "content": [
         {
           "image": "/images/home/doxxbetBetting.png",
-          "text": "#DOXXbet betting"
+          "text": "#DOXXBET BETTING"
         },
         {
           "image": "/images/home/doxxbetCasino.png",
-          "text": "#DOXXbet casino"
+          "text": "#DOXXBET CASINO"
         },
         {
           "image": "/images/home/365bank.png",
@@ -141,12 +141,12 @@
     {
       "image": "/images/projects/doxxbetBetting.png",
       "title": "#DOXXBET BETTING",
-      "text": "My role in this project involves the development, implementation, and testing of new features, fixing undesired errors, and creating new components in accordance with the user interface design for the mobile application DOXXbet betting. This application was developed in Swift and utilizes the SwiftUI framework. The development process takes place within a 4-member team. For code management and team coordination, we use tools like Git for version control and GitLab for hosting repositories. Jira serves as a tool for tracking tasks and assigning them to individual team members. In addition, we integrate various external libraries to ensure the reliability and efficiency of our development such as SignalR, Alamofire, Firebase, SwiftLint, and others. In this way, we strive to achieve high quality and functionality in the resulting DOXXbet betting mobile application. Data in the application is obtained from our own backend, managed by another team. The application's structure consists of three libraries. The first is dedicated to the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and similar functionalities. An important aspect of our development is the component-based approach, ensuring that individual parts of the application are separated and reusable. This creates an efficient and sustainable development process."
+      "text": "My role in this project involves the development, implementation, and testing of new features, fixing undesired errors, and creating new components in accordance with the user interface design for the mobile application %doxxbet-betting%. This application was developed in Swift and utilizes the SwiftUI framework. The development process takes place within a 4-member team. For code management and team coordination, we use tools like Git for version control and GitLab for hosting repositories. Jira serves as a tool for tracking tasks and assigning them to individual team members. In addition, we integrate various external libraries to ensure the reliability and efficiency of our development such as SignalR, Alamofire, Firebase, SwiftLint, and others. In this way, we strive to achieve high quality and functionality in the resulting DOXXbet betting mobile application. Data in the application is obtained from our own backend, managed by another team. The application's structure consists of three libraries. The first is dedicated to the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and similar functionalities. An important aspect of our development is the component-based approach, ensuring that individual parts of the application are separated and reusable. This creates an efficient and sustainable development process."
     },
     {
       "image": "/images/projects/doxxbetCasino.png",
       "title": "#DOXXBET CASINO",
-      "text": "Within the DOXXbet casino project, my role involves the development, implementation, and testing of new features for the mobile application. Similar to the DOXXbet betting application, we work with Swift and utilize the SwiftUI framework. Our 4-member team manages version control using Git and GitLab, tracks tasks through Jira, and incorporates various libraries such as SignalR, Alamofire, Firebase, SwiftLint, and others. Similar to DOXXbet betting, data in the application is managed by our own backend, overseen by another team. The three main libraries encompassed in the application structure are shared between both projects - DOXXbet betting and DOXXbet casino. The first library focuses on the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and more. As in the case of DOXXbet betting, we prioritize a component-based approach to achieve modularity and reusability of application parts."
+      "text": "Within the DOXXbet casino project, my role involves the development, implementation, and testing of new features for the mobile application. Similar to the %doxxbet-casino% application, we work with Swift and utilize the SwiftUI framework. Our 4-member team manages version control using Git and GitLab, tracks tasks through Jira, and incorporates various libraries such as SignalR, Alamofire, Firebase, SwiftLint, and others. Similar to DOXXbet betting, data in the application is managed by our own backend, overseen by another team. The three main libraries encompassed in the application structure are shared between both projects - DOXXbet betting and DOXXbet casino. The first library focuses on the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and more. As in the case of DOXXbet betting, we prioritize a component-based approach to achieve modularity and reusability of application parts."
     },
     {
       "image": "/images/projects/365bank.png",

@@ -100,11 +100,11 @@
       "content": [
         {
           "image": "/images/home/doxxbetBetting.png",
-          "text": "#DOXXbet tipovanie "
+          "text": "#DOXXBET TIPOVANIE "
         },
         {
           "image": "/images/home/doxxbetCasino.png",
-          "text": "#DOXXbet kasíno"
+          "text": "#DOXXBET KASÍNO"
         },
         {
           "image": "/images/home/365bank.png",
@@ -141,7 +141,7 @@
     {
       "image": "/images/projects/doxxbetBetting.png",
       "title": "#DOXXBET TIPOVANIE",
-      "text": "Moja úloha v tomto projekte spočíva v rozvoji, implementácii a testovaní nových funkcií, odstraňovaní nežiaducich chýb a vytváraní nových komponentov v súlade s dizajnom používateľského rozhrania do mobilnej aplikácie %doxxbet. Táto aplikácia bola vyvinutá v jazyku Swift a využíva framework SwiftUI. Proces vývoja prebieha v rámci 4-členného tímu, kde na správu kódu a koordináciu práce v tíme používame nástroje ako Git a GitLab pre hosting repozitárov. Jira nám slúži ako nástroj na sledovanie úloh a ich pridelenie jednotlivým členom tímu. Okrem toho integrujeme rôzne externé knižnice, ako sú SignalR, Alamofire, Firebase, SwiftLint a ďalšie, aby sme zabezpečili spoľahlivosť a efektívnosť nášho vývoja. Týmto spôsobom sa snažíme dosiahnuť vysokú kvalitu a funkčnosť výslednej mobilnej aplikácie DOXXbet tipovanie. Dáta v aplikácii sú získavané z nášho vlastného backendu, ktorý spravuje iný tím. Štruktúra aplikácie pozostáva z troch knižníc. Prvá je venovaná používateľskému rozhraniu (UI), druhá sa zaoberá sieťovým pripojením (networking), a tretia obsahuje základné obrazovky, ako napríklad prihlásenie, registrácia a podobne. Dôležitým aspektom nášho vývoja je komponentový prístup, ktorý zabezpečuje, že jednotlivé časti aplikácie sú oddelené a znovupoužiteľné. To vytvára efektívny a udržateľný vývojový proces."
+      "text": "Moja úloha v tomto projekte spočíva v rozvoji, implementácii a testovaní nových funkcií, odstraňovaní nežiaducich chýb a vytváraní nových komponentov v súlade s dizajnom používateľského rozhrania do mobilnej aplikácie %doxxbet-betting%. Táto aplikácia bola vyvinutá v jazyku Swift a využíva framework SwiftUI. Proces vývoja prebieha v rámci 4-členného tímu, kde na správu kódu a koordináciu práce v tíme používame nástroje ako Git a GitLab pre hosting repozitárov. Jira nám slúži ako nástroj na sledovanie úloh a ich pridelenie jednotlivým členom tímu. Okrem toho integrujeme rôzne externé knižnice, ako sú SignalR, Alamofire, Firebase, SwiftLint a ďalšie, aby sme zabezpečili spoľahlivosť a efektívnosť nášho vývoja. Týmto spôsobom sa snažíme dosiahnuť vysokú kvalitu a funkčnosť výslednej mobilnej aplikácie DOXXbet tipovanie. Dáta v aplikácii sú získavané z nášho vlastného backendu, ktorý spravuje iný tím. Štruktúra aplikácie pozostáva z troch knižníc. Prvá je venovaná používateľskému rozhraniu (UI), druhá sa zaoberá sieťovým pripojením (networking), a tretia obsahuje základné obrazovky, ako napríklad prihlásenie, registrácia a podobne. Dôležitým aspektom nášho vývoja je komponentový prístup, ktorý zabezpečuje, že jednotlivé časti aplikácie sú oddelené a znovupoužiteľné. To vytvára efektívny a udržateľný vývojový proces."
     },
     {
       "image": "/images/projects/doxxbetCasino.png",

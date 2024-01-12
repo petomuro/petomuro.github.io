@@ -65,7 +65,7 @@ export const innerHtml = (text: string): string => {
         )
         .replace(
             "%doxxbet-casino%",
-            "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>DOXXbet casino</span></a>"
+            "<a class='no-underline' target='_blank' href='https://apps.apple.com/sk/app/doxxbet-kas%C3%ADno-online/id1522293601'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>DOXXbet casino</span></a>"
         )
         .replace(
             "%doxxbet-betting%",
@@ -114,7 +114,7 @@ export const innerHtml = (text: string): string => {
         )
         .replace(
             "%doxxbet-casino%",
-            "<a class='no-underline' target='_blank' href='https://apps.apple.com/us/app/scorable-app/id1014504737'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>DOXXbet kasíno</span></a>"
+            "<a class='no-underline' target='_blank' href='https://apps.apple.com/sk/app/doxxbet-kas%C3%ADno-online/id1522293601'><span class='text-sm sm:text-sm md:text-base lg:text-lg xl:text-xl text-white-dark-color underline'>DOXXbet kasíno</span></a>"
         )
         .replace(
             "%doxxbet-betting%",
