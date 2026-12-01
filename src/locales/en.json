@@ -57,7 +57,7 @@
     "secondSection": {
       "image": "/images/home/strenghtsEN.gif",
       "title": "#STRENGTHS AND INTERESTS",
-      "text": "One of my biggest drivers is my passion for solving problems through IT. I'm a team player, who never lets a teammate down. While working in IT, I have gained valuable insights into its practical application, and developed a deeper understanding of day-to-day operations across several different industries. Over the time, I worked on many projects with tight deadlines, which allowed me to develop excellent time management skills. Therefore, I always deliver projects on time, within specs. and above required standards. My main career goal is to continuously improve, acquire new knowledge and skills. I consider neural networks, deep learning, machine learning or artificial intelligence in general to be the most interesting topics in the IT industry. I also enjoy developing native, web and hybrid applications."
+      "text": "I enjoy solving problems with software and turning designs into apps that feel good to use. I like working in a team, I care about clean, reusable code, and I keep learning new things. Today I focus on native iOS development with Swift and SwiftUI. I am still interested in neural networks and machine learning, the topic of my bachelor's thesis."
     },
     "thirdSection": {
       "content": [
@@ -95,7 +95,7 @@
     },
     "fourthSection": {
       "title": "#MY BIGGEST MILESTONES",
-      "text": "During my career I collaborated on many projects, taking my knowledge and practice to the next higher level. So far, among my biggest achievements, I consider DOXXbet betting, DOXXbet casino, the upgrade of the bank's internal system, and the %scorabble%, which I was responsible for. Currently, in my free time, I am working on my own project - a multi-platform application for Android and iOS devices - created in Flutter. You can find all other details about my work in the Projects section.",
+      "text": "Over the years I have worked on projects across several industries. Among the most important ones are the DOXXbet betting and DOXXbet casino apps, the upgrade of a bank's internal system, and the %scorabble%, which I was responsible for. In my free time I build my own SwiftUI apps and publish small open-source Swift packages on GitHub. You can find more details in the Projects section.",
       "label": "Projects",
       "content": [
         {
@@ -141,12 +141,12 @@
     {
       "image": "/images/projects/doxxbetBetting.png",
       "title": "#DOXXBET BETTING",
-      "text": "My role in this project involves the development, implementation, and testing of new features, fixing undesired errors, and creating new components in accordance with the user interface design for the mobile application %doxxbet-betting%. This application was developed in Swift and utilizes the SwiftUI framework. The development process takes place within a 4-member team. For code management and team coordination, we use tools like Git for version control and GitLab for hosting repositories. Jira serves as a tool for tracking tasks and assigning them to individual team members. In addition, we integrate various external libraries to ensure the reliability and efficiency of our development such as SignalR, Alamofire, Firebase, SwiftLint, and others. In this way, we strive to achieve high quality and functionality in the resulting DOXXbet betting mobile application. Data in the application is obtained from our own backend, managed by another team. The application's structure consists of three libraries. The first is dedicated to the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and similar functionalities. An important aspect of our development is the component-based approach, ensuring that individual parts of the application are separated and reusable. This creates an efficient and sustainable development process."
+      "text": "I develop new features for the %doxxbet-betting% mobile app in Swift and SwiftUI: from implementing UI components according to the design, through integration with the backend, to testing and fixing bugs. The app is built from reusable, modular components shared with the DOXXbet casino app."
     },
     {
       "image": "/images/projects/doxxbetCasino.png",
       "title": "#DOXXBET CASINO",
-      "text": "Within the DOXXbet casino project, my role involves the development, implementation, and testing of new features for the mobile application. Similar to the %doxxbet-casino% application, we work with Swift and utilize the SwiftUI framework. Our 4-member team manages version control using Git and GitLab, tracks tasks through Jira, and incorporates various libraries such as SignalR, Alamofire, Firebase, SwiftLint, and others. Similar to DOXXbet betting, data in the application is managed by our own backend, overseen by another team. The three main libraries encompassed in the application structure are shared between both projects - DOXXbet betting and DOXXbet casino. The first library focuses on the user interface (UI), the second handles networking, and the third contains fundamental screens such as login, registration, and more. As in the case of DOXXbet betting, we prioritize a component-based approach to achieve modularity and reusability of application parts."
+      "text": "On the %doxxbet-casino% mobile app I develop and test new features in Swift and SwiftUI. The app shares its UI components, networking and core screens with the DOXXbet betting app, so improvements in one project benefit both."
     },
     {
       "image": "/images/projects/365bank.png",
@@ -161,7 +161,7 @@
     {
       "image": "/images/global/peterMurinEN.png",
       "title": "#PETER MURIN",
-      "text": "A personal website that I decided to create as an alternative to a CV. This website contains my work experience, my strengths or interests and the biggest milestones (or projects) that I have worked on during my career. The website consists of three parts: front-end (Vue), back-end (Express) and database (PostgreSQL)."
+      "text": "My personal website, an alternative to a classic CV. It shows my work experience, interests and the most important projects I have worked on. Built with Vue 3, TypeScript and Vite, hosted on GitHub Pages, with a contact form powered by EmailJS."
     },
     {
       "image": "/images/projects/virtualKiosk-ekolok.png",

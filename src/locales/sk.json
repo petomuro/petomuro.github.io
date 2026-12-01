@@ -57,7 +57,7 @@
     "secondSection": {
       "image": "/images/home/strenghtsSK.gif",
       "title": "#OSOBNOSTNÉ PREDPOKLADY A ZÁUJMY",
-      "text": "Medzi moju najsilnejšiu stránku patrí zapálenie k tomu čo aktuálne robím. Som tímový hráč, ktorý nenechá spoluhráča v štychu. Moje predchádzajúce skúsenosti mi poskytujú prax z viacerých odvetví vďaka nim som flexibilný. Mám skvelý time management, preto mi nerobí problém práca pod tlakom. Mojím cieľom je napredovať, neustále sa zlepšovať, naberať nové vedomosti a zručnosti. Za najzaujímavejšiu tématiku z odvetvia IT považujem neurónové siete, hlboké učenie, strojové učenie alebo vo všeobecnosti umelú inteligenciu. Taktiež som sa našiel aj v natívnych, webových a hybridných aplikáciách."
+      "text": "Baví ma riešiť problémy pomocou softvéru a premieňať návrhy na aplikácie, ktoré sa príjemne používajú. Rád pracujem v tíme, záleží mi na čistom a znovupoužiteľnom kóde a neustále sa učím nové veci. Dnes sa venujem hlavne natívnemu vývoju pre iOS vo Swifte a SwiftUI. Stále ma zaujímajú neurónové siete a strojové učenie, ktorým som sa venoval aj v bakalárskej práci."
     },
     "thirdSection": {
       "content": [
@@ -95,7 +95,7 @@
     },
     "fourthSection": {
       "title": "#MOJE NAJVÄČŠIE MILNÍKY",
-      "text": "Počas mojej kariéry som sa stretol z mnohými projektami, ktoré posunuli moje vedomosti a prax na vyššiu úroveň. Medzi moje najväčšie milníky radím DOXXbet tipovanie, DOXXbet kasíno, upgrade interného systému banky, či aplikáciu vytvorenú na počítanie skóre svetoznámej hry, ktorú som dostal na zodpovednosť. Aktuálne vo voľnom čase pracujem na vlastnom projekte, ktorý bude multiplatformová aplikácia pre Android a iOS zariadenia, vytvorená vo Flutteri. Všetky ďalšie podrobnosti o mojej tvorbe nájdete v sekcii Projekty.",
+      "text": "Počas rokov som pracoval na projektoch z viacerých odvetví. Medzi najdôležitejšie patria aplikácie DOXXbet tipovanie a DOXXbet kasíno, upgrade interného systému banky či aplikácia na počítanie skóre svetoznámej hry, ktorú som dostal na zodpovednosť. Vo voľnom čase tvorím vlastné aplikácie v SwiftUI a na GitHube zverejňujem menšie open-source Swift balíčky. Viac podrobností nájdete v sekcii Projekty.",
       "label": "Projekty",
       "content": [
         {
@@ -141,12 +141,12 @@
     {
       "image": "/images/projects/doxxbetBetting.png",
       "title": "#DOXXBET TIPOVANIE",
-      "text": "Moja úloha v tomto projekte spočíva v rozvoji, implementácii a testovaní nových funkcií, odstraňovaní nežiaducich chýb a vytváraní nových komponentov v súlade s dizajnom používateľského rozhrania do mobilnej aplikácie %doxxbet-betting%. Táto aplikácia bola vyvinutá v jazyku Swift a využíva framework SwiftUI. Proces vývoja prebieha v rámci 4-členného tímu, kde na správu kódu a koordináciu práce v tíme používame nástroje ako Git a GitLab pre hosting repozitárov. Jira nám slúži ako nástroj na sledovanie úloh a ich pridelenie jednotlivým členom tímu. Okrem toho integrujeme rôzne externé knižnice, ako sú SignalR, Alamofire, Firebase, SwiftLint a ďalšie, aby sme zabezpečili spoľahlivosť a efektívnosť nášho vývoja. Týmto spôsobom sa snažíme dosiahnuť vysokú kvalitu a funkčnosť výslednej mobilnej aplikácie DOXXbet tipovanie. Dáta v aplikácii sú získavané z nášho vlastného backendu, ktorý spravuje iný tím. Štruktúra aplikácie pozostáva z troch knižníc. Prvá je venovaná používateľskému rozhraniu (UI), druhá sa zaoberá sieťovým pripojením (networking), a tretia obsahuje základné obrazovky, ako napríklad prihlásenie, registrácia a podobne. Dôležitým aspektom nášho vývoja je komponentový prístup, ktorý zabezpečuje, že jednotlivé časti aplikácie sú oddelené a znovupoužiteľné. To vytvára efektívny a udržateľný vývojový proces."
+      "text": "Vyvíjam nové funkcie mobilnej aplikácie %doxxbet-betting% vo Swifte a SwiftUI: od implementácie UI komponentov podľa dizajnu, cez napojenie na backend, až po testovanie a opravu chýb. Aplikácia je postavená z modulárnych, znovupoužiteľných komponentov, ktoré zdieľa s aplikáciou DOXXbet kasíno."
     },
     {
       "image": "/images/projects/doxxbetCasino.png",
       "title": "#DOXXBET KASÍNO",
-      "text": "V rámci projektu %doxxbet-casino% mám za úlohu vyvíjať, implementovať a testovať nové funkcie pre mobilnú aplikáciu. Podobne ako pri aplikácii DOXXbet tipovanie, aj tu pracujeme v jazyku Swift a využívame framework SwiftUI. Náš 4-členný tím sa orientuje na správu verzii pomocou nástrojov Git a GitLab, sledovanie úloh prostredníctvom Jiry a využíva rôzne knižnice, ako sú SignalR, Alamofire, Firebase, SwiftLint a ďalšie. Podobne ako pri DOXXbet tipovanie, dáta v aplikácii sú spravované z nášho vlastného backendu, ktorý je v kompetencii iného tímu. Tri hlavné knižnice, ktoré zahŕňa štruktúra aplikácie, sú spoločné pre oba projekty - DOXXbet tipovanie aj DOXXbet kasíno. Prvá sa zaoberá používateľským rozhraním (UI), druhá sa venuje sieťovému pripojeniu (networking), a tretia obsahuje základné obrazovky, ako napríklad prihlásenie, registrácia a ďalšie. Ako v prípade DOXXbet tipovanie, aj tu preferujeme komponentový prístup, aby sme dosiahli modularitu a znovupoužiteľnosť častí aplikácie."
+      "text": "Na mobilnej aplikácii %doxxbet-casino% vyvíjam a testujem nové funkcie vo Swifte a SwiftUI. Aplikácia zdieľa UI komponenty, networking aj základné obrazovky s aplikáciou DOXXbet tipovanie, takže vylepšenia v jednom projekte pomáhajú obom."
     },
     {
       "image": "/images/projects/365bank.png",
@@ -161,7 +161,7 @@
     {
       "image": "/images/global/peterMurinSK.png",
       "title": "#PETER MURÍN",
-      "text": "Osobná webstránka, ktorú som sa rozhodol vytvoriť ako alternatívu k životopisu. Táto webstránka obsahuje moje pracovné skúsenosti, silné stránky či záujmy a najväčšie milníky (respektíve projekty), na ktorých som počas svojej kariéry pracoval. Webstránku tvoria tri časti a to front-end (Vue), back-end (Express) a databáza (PostgreSQL)."
+      "text": "Moja osobná webstránka ako alternatíva ku klasickému životopisu. Obsahuje moje pracovné skúsenosti, záujmy a najdôležitejšie projekty, na ktorých som pracoval. Vytvorená vo Vue 3, TypeScripte a Vite, hostovaná na GitHub Pages, s kontaktným formulárom cez EmailJS."
     },
     {
       "image": "/images/projects/virtualKiosk-ekolok.png",
